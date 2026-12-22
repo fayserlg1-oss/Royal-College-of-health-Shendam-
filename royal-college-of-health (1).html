@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Royal College of Health, Shendam</title>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b2447;--green:#0f7a46;--mint:#e8f4ed;--white:#fff;--ink:#1c2733;--line:#d3e0d9}
+*{box-sizing:border-box;margin:0}
+body{font:16px/1.6 'Public Sans',Arial,sans-serif;color:var(--ink);background:var(--white)}
+h1,h2,h3{font-family:'Source Serif 4',Georgia,serif;color:var(--navy);line-height:1.2;margin-bottom:12px}
+h1{font-size:clamp(2rem,6vw,3.4rem)}h2{font-size:1.9rem}
+header{position:sticky;top:0;background:var(--navy);z-index:5;display:flex;flex-wrap:wrap;align-items:center;padding:10px 5%;gap:10px}
+.brand{color:#fff;font:700 1.15rem 'Source Serif 4',serif;margin-right:auto;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:4px;width:100%}
+nav a{color:#dce6f2;text-decoration:none;padding:6px 10px;border-radius:4px;font-size:.92rem}
+nav a.on,nav a:hover{background:var(--green);color:#fff}
+#menu{display:none}
+.btn{display:inline-block;background:var(--green);color:#fff;border:2px solid var(--green);padding:10px 20px;border-radius:5px;font:600 1rem 'Public Sans',sans-serif;cursor:pointer;text-decoration:none}
+.btn.alt{background:#fff;color:var(--navy);border-color:var(--navy)}
+:focus-visible{outline:3px solid #f2b705;outline-offset:2px}
+section{display:none;padding:40px 5%;max-width:1100px;margin:auto;min-height:70vh}
+section.on{display:block}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:20px}
+.box{border:1px solid var(--line);border-top:4px solid var(--green);border-radius:6px;padding:18px;background:#fff}
+.steps{background:var(--mint);padding:20px 20px 20px 40px;border-radius:8px;margin-top:30px}
+form{max-width:520px}
+label{display:block;font-weight:600;margin-top:12px}
+input,select{width:100%;padding:10px;border:1px solid #9fb3a8;border-radius:5px;font:inherit;background:#fff}
+form .btn{margin-top:16px}
+.msg{background:var(--mint);border-left:4px solid var(--green);padding:12px;margin-top:16px}
+.msg:empty{display:none}
+fieldset{border:1px solid var(--line);border-radius:6px;margin-top:14px;padding:12px}
+fieldset label{font-weight:400}fieldset input{width:auto;margin-right:8px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;margin-top:14px}
+th,td{border:1px solid var(--line);padding:9px;text-align:left;white-space:nowrap}
+th{background:var(--navy);color:#fff}
+.id{width:320px;max-width:100%;border:2px solid var(--navy);border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 14px 30px #0b244733}
+.id .top{background:var(--navy);color:#fff;text-align:center;padding:12px;border-bottom:6px solid var(--green);font-family:'Source Serif 4',serif}
+.id .top small{display:block;font-family:'Public Sans',sans-serif}
+.id .body{padding:16px;text-align:center}
+.photo{width:110px;height:130px;margin:0 auto 10px;background:var(--mint);border:2px solid var(--green);display:grid;place-items:center;object-fit:cover}
+footer{background:var(--navy);color:#dce6f2;padding:24px 5%;text-align:center}
+@media(max-width:760px){
+.hero{grid-template-columns:1fr}
+#menu{display:block;background:none;color:#fff;border:1px solid #fff;border-radius:4px;padding:6px 12px}
+nav{display:none;flex-direction:column}nav.open{display:flex}
+}
+@media print{
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+header,footer,.noprint{display:none!important}
+section{padding:0;min-height:0}
+.id{box-shadow:none;margin:auto}
+body.sheet #panel>:not(#resultList),body.sheet #admin>:not(#panel),body.sheet #resultList>:not(.printme){display:none!important}
+body.sheet .scroll{overflow:visible}body.sheet th,body.sheet td{white-space:normal;font-size:11px;padding:4px}
+}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#home">Royal College of Health</a>
+<button id="menu" aria-label="Open menu">Menu</button>
+<a class="btn" href="#apply">Apply Now</a>
+<a class="btn alt" href="#login">Student Login</a>
+<nav id="nav">
+<a href="#home">Home</a><a href="#about">About</a><a href="#courses">Courses</a><a href="#news">News & Activities</a><a href="#apply">Book Aptitude Test</a><a href="#exam">Online Exam</a><a href="#dashboard">Dashboard</a><a href="#fees">School Fees</a><a href="#admission">Admission Letter</a><a href="#results">Results</a><a href="#idcard">Student ID Card</a><a href="#admin">Admin</a>
+</nav>
+</header>
+
+<main>
+<section id="home">
+<div class="hero">
+<div>
+<h1>Train for a career in health, here in Shendam</h1>
+<p>Royal College of Health prepares students in Plateau State to care for their communities through five professional programmes.</p>
+<div class="row"><a class="btn" href="#apply">Apply Now</a><a class="btn alt" href="#login">Student Login</a></div>
+</div>
+<div class="id" aria-label="Sample student ID card">
+<div class="top">Royal College of Health<small>Shendam, Plateau State</small></div>
+<div class="body"><div class="photo">Photo</div><h3>Your name here</h3><p>Your course<br>Your matriculation number</p></div>
+</div>
+</div>
+<ol class="steps">
+<li>Apply and book your aptitude test date.</li>
+<li>Take the online exam with your application number.</li>
+<li>Pass, create your password and receive your matriculation number.</li>
+<li>Log in to view fees and print your ID card.</li>
+</ol>
+</section>
+
+<section id="about">
+<h2>About the college</h2>
+<p>Royal College of Health is located in Shendam, Plateau State, Nigeria. We train health workers who combine sound knowledge with practical skill and respect for patients.</p>
+<div class="grid">
+<div class="box"><h3>Our mission</h3><p>To provide practical, ethical health education that serves rural and urban communities.</p></div>
+<div class="box"><h3>Our vision</h3><p>A healthier Plateau State and Nigeria, served by competent and caring professionals.</p></div>
+<div class="box"><h3>Our values</h3><p>Integrity, compassion, discipline and excellence.</p></div>
+</div>
+</section>
+
+<section id="courses">
+<h2>Courses</h2>
+<div class="grid" id="courseList"></div>
+</section>
+
+<section id="news">
+<h2>School activities and news</h2>
+<div class="grid">
+<div class="box"><h3>Admission applications open</h3><p>Prospective students can book an aptitude test date online.</p></div>
+<div class="box"><h3>Community health outreach</h3><p>Students take part in health talks, blood pressure checks and hygiene education.</p></div>
+<div class="box"><h3>Orientation and matriculation</h3><p>New students are welcomed and introduced to college rules. Dates will be announced.</p></div>
+<div class="box"><h3>Sports and cultural day</h3><p>Football, athletics, debates and cultural displays for all departments.</p></div>
+</div>
+</section>
+
+<section id="apply">
+<h2>Book your aptitude test date</h2>
+<form id="applyForm">
+<label>Full name<input name="name" required></label>
+<label>Phone number<input name="phone" type="tel" pattern="[0-9+ ]{10,15}" required></label>
+<label>Email<input name="email" type="email" required></label>
+<label>Course<select name="course" class="courses" required></select></label>
+<label>Test date<input name="date" type="date" id="date" required></label>
+<button class="btn">Book test date</button>
+</form>
+<div class="msg" id="applyMsg" role="status"></div>
+</section>
+
+<section id="exam">
+<h2>Online exam for new students</h2>
+<p>Answer all five questions. You need 3 correct to pass.</p>
+<form id="examForm">
+<label>Application number<input name="app" id="appNo" required></label>
+<div id="questions"></div>
+<label>Create a password (6 characters or more)<input name="pass" type="password" minlength="6" required></label>
+<button class="btn">Submit exam</button>
+</form>
+<div class="msg" id="examMsg" role="status"></div>
+</section>
+
+<section id="login">
+<h2>Student login</h2>
+<form id="loginForm">
+<label>Matriculation number<input name="sid" required></label>
+<label>Password<input name="pass" type="password" required></label>
+<button class="btn">Log in</button>
+</form>
+<p class="msg">Demo account: <b>RCH/DEMO/001</b>, password <b>demo123</b></p>
+<div class="msg" id="loginMsg" role="status"></div>
+</section>
+
+<section id="dashboard"><h2>Student dashboard</h2><div id="dash"></div></section>
+
+<section id="fees">
+<h2>School fees per course and semester</h2>
+<p>Sample figures. Please confirm current fees with the bursary before paying.</p>
+<div class="scroll"><table><thead><tr><th>Course</th><th>First semester</th><th>Second semester</th><th>Session total</th></tr></thead><tbody id="feeRows"></tbody></table></div>
+</section>
+
+<section id="admission"><h2 class="noprint">Admission confirmation</h2><div id="letter"></div></section>
+
+<section id="results"><h2>My results</h2><div id="myResults"></div></section>
+
+<section id="idcard"><h2 class="noprint">Print student ID card</h2><div id="card"></div></section>
+<section id="admin">
+<h2>Admin</h2>
+<form id="adminLogin">
+<label>Username<input name="user" required></label>
+<label>Password<input name="pass" type="password" required></label>
+<button class="btn">Log in as admin</button>
+<p class="msg">Demo admin: <b>admin</b>, password <b>admin123</b></p>
+</form>
+<div class="msg" id="adminMsg" role="status"></div>
+<div id="panel" hidden>
+<button class="btn alt" id="adminOut">Log out</button>
+<h3 style="margin-top:24px">Aptitude test applications</h3>
+<div class="scroll"><table><thead><tr><th>Number</th><th>Name</th><th>Phone</th><th>Course</th><th>Test date</th><th>Matriculation number</th></tr></thead><tbody id="appRows"></tbody></table></div>
+<h3 style="margin-top:24px">Add a student and generate a matriculation number</h3>
+<form id="addForm">
+<label>Full name<input name="name" required></label>
+<label>Course<select name="course" id="addCourse" required></select></label>
+<label>Temporary password<input name="pass" minlength="6" required></label>
+<button class="btn">Add student</button>
+</form>
+<h3 style="margin-top:24px">Students</h3>
+<div class="scroll"><table><thead><tr><th>Matriculation number</th><th>Name</th><th>Course</th><th>Admission</th><th>Action</th></tr></thead><tbody id="studentRows"></tbody></table></div>
+<h3 style="margin-top:24px">Publish department results</h3>
+<form id="resultForm">
+<label>Department<select name="course" id="resCourse" required></select></label>
+<label>Level<select name="level"><option>Year 1</option><option>Year 2</option><option>Year 3</option></select></label>
+<label>Semester<select name="sem"><option>First semester</option><option>Second semester</option></select></label>
+<label>Subject (code and title)<input name="subject" required></label>
+<label>Scores, one student per line: matriculation number, score<textarea name="rows" rows="6" style="width:100%;font:inherit" placeholder="RCH/CH/26/0001, 68" required></textarea></label>
+<button class="btn">Publish results</button>
+</form>
+<h3 style="margin-top:24px">Published results by department and level</h3>
+<div id="resultList"></div>
+<h3 style="margin-top:24px">Edit school fees</h3>
+<form id="feeForm"><div id="feeInputs"></div><button class="btn">Save fees</button></form>
+<h3 style="margin-top:24px">Post news</h3>
+<form id="newsForm">
+<label>Title<input name="title" required></label>
+<label>Details<input name="text" required></label>
+<label>Photo (optional)<input name="photo" type="file" accept="image/*"></label>
+<label>Photo caption<input name="caption"></label>
+<button class="btn">Publish news</button>
+</form>
+<h3 style="margin-top:24px">Posted news</h3>
+<div id="newsAdmin"></div>
+</div>
+</section>
+</main>
+
+<footer>Royal College of Health, Shendam, Plateau State, Nigeria<br>Admissions: visit the college office<br>&copy; 2026</footer>
+
+<script>
+const $=s=>document.querySelector(s);
+const courses=[
+["Community Health","CH","Primary health care, disease prevention, maternal and child health.",85000,75000],
+["Pharmacy Technician","PT","Dispensing support, drug storage, pharmacy records and safety.",90000,80000],
+["Medical Laboratory Technician","MLT","Specimen handling, laboratory tests and quality control.",95000,85000],
+["Public Health","PH","Epidemiology, environmental health and health promotion.",80000,70000],
+["Health Information Management","HIM","Medical records, health data, coding and confidentiality.",75000,65000]];
+const quiz=[
+["Which organ pumps blood around the body?",["Liver","Heart","Kidney"],1],
+["What is the normal human body temperature?",["About 37°C","About 27°C","About 47°C"],0],
+["Which disease is spread by mosquitoes?",["Diabetes","Malaria","Asthma"],1],
+["What is 15% of 200?",["15","30","45"],1],
+["Choose the correct sentence.",["She go to class.","She goes to class.","She going to class."],1]];
+// Data is saved in this browser only
+let db={apps:{},students:{"RCH/DEMO/001":{name:"Demo Student",course:0,pass:"demo123"}}},me=null;
+try{db=JSON.parse(localStorage.getItem("rch"))||db}catch(e){}
+const save=()=>{try{localStorage.setItem("rch",JSON.stringify(db))}catch(e){}};
+const esc=t=>String(t).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const naira=n=>"₦"+n.toLocaleString("en-NG");
+const data=f=>Object.fromEntries(new FormData(f));
+
+$("#courseList").innerHTML=courses.map(c=>`<div class="box"><h3>${c[0]}</h3><p>${c[2]}</p><div class="row"><a class="btn" href="#apply">Apply Now</a></div></div>`).join("");
+$(".courses").innerHTML='<option value="">Select a course</option>'+courses.map((c,i)=>`<option value="${i}">${c[0]}</option>`).join("");
+$("#feeRows").innerHTML=courses.map(c=>`<tr><td>${c[0]}</td><td>${naira(c[3])}</td><td>${naira(c[4])}</td><td>${naira(c[3]+c[4])}</td></tr>`).join("");
+$("#questions").innerHTML=quiz.map((q,i)=>`<fieldset><legend>${i+1}. ${q[0]}</legend>${q[1].map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}" required>${o}</label>`).join("")}</fieldset>`).join("");
+const t=new Date();t.setDate(t.getDate()+1);
+$("#date").min=t.toLocaleDateString("en-CA");
+
+$("#applyForm").onsubmit=e=>{
+e.preventDefault();const d=data(e.target),no="APP"+Date.now().toString().slice(-6);
+db.apps[no]=d;save();e.target.reset();$("#appNo").value=no;
+$("#applyMsg").innerHTML=`Test date booked for <b>${esc(d.date)}</b>. Your application number is <b>${no}</b>. Write it down. <a href="#exam">Go to the online exam</a>`;
+};
+
+// One running number per course; numbers are never reused
+function newMatric(i){
+db.seq=db.seq||{};const code=courses[i][1];let id;
+do{db.seq[code]=(db.seq[code]||0)+1;id=`RCH/${code}/26/${String(db.seq[code]).padStart(4,"0")}`}while(db.students[id]);
+return id;
+}
+
+$("#examForm").onsubmit=e=>{
+e.preventDefault();const d=data(e.target),no=d.app.trim().toUpperCase(),a=db.apps[no],out=$("#examMsg");
+if(!a){out.textContent="Application number not found. Book a test date first.";return}
+if(a.sid){out.textContent="You have already passed. Your matriculation number is "+a.sid+".";return}
+const score=quiz.filter((q,i)=>d["q"+i]==q[2]).length;
+if(score<3){out.textContent=`You scored ${score} out of 5. Review and try again.`;return}
+const sid=newMatric(+a.course);
+db.students[sid]={name:a.name,course:+a.course,pass:d.pass};a.sid=sid;save();e.target.reset();
+out.innerHTML=`You passed with ${score} out of 5. Your matriculation number is <b>${sid}</b>. <a href="#login">Log in now</a>`;
+};
+
+$("#loginForm").onsubmit=e=>{
+e.preventDefault();const d=data(e.target),sid=d.sid.trim().toUpperCase(),s=db.students[sid];
+if(!s||s.pass!==d.pass){$("#loginMsg").textContent="Matriculation number or password is incorrect.";return}
+e.target.reset();$("#loginMsg").textContent="";
+twoFactor($("#loginForm"),()=>{me=sid;render();location.hash="dashboard"});
+};
+
+// Login code: generated automatically, valid for 2 minutes
+function twoFactor(loginForm,done){
+const box=document.createElement("form");let code,ends,tries=0;
+box.innerHTML='<p class="msg">Demo: your code is <b data-code></b>. It expires in <b data-time></b>.</p><label>Enter the 6-digit code<input name="code" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required></label><div class="row"><button class="btn">Verify code</button><button type="button" class="btn alt">Cancel</button></div><p role="alert"></p>';
+loginForm.hidden=true;loginForm.after(box);
+const q=x=>box.querySelector(x);
+const fresh=()=>{code=String(crypto.getRandomValues(new Uint32Array(1))[0]%1000000).padStart(6,"0");ends=Date.now()+120000;q("[data-code]").textContent=code};
+const tick=()=>{if(Date.now()>=ends)fresh();const t=Math.ceil((ends-Date.now())/1000);q("[data-time]").textContent=Math.floor(t/60)+":"+String(t%60).padStart(2,"0")};
+fresh();tick();const timer=setInterval(tick,1000);
+const close=()=>{clearInterval(timer);box.remove();loginForm.hidden=false};
+q(".alt").onclick=close;
+box.onsubmit=e=>{
+e.preventDefault();
+if(Date.now()<ends&&q("input").value===code){close();done();return}
+q("input").value="";
+if(++tries>=5){close();alert("Incorrect code entered 5 times. Log in again.");return}
+q("[role=alert]").textContent="Incorrect code. Try again.";
+};
+}
+
+function render(){
+const s=db.students[me],ask='<p>Log in to see this page.</p><div class="row"><a class="btn" href="#login">Student Login</a></div>';
+if(!s){$("#dash").innerHTML=$("#card").innerHTML=$("#letter").innerHTML=$("#myResults").innerHTML=ask;return}
+const c=courses[s.course];
+$("#dash").innerHTML=`<p>Welcome, <b>${esc(s.name)}</b></p><div class="grid">
+<div class="box"><h3>My course</h3><p>${c[0]}<br>${esc(me)}</p></div>
+<div class="box"><h3>My fees</h3><p>First semester: ${naira(c[3])}<br>Second semester: ${naira(c[4])}<br>Pay at the college bursary.</p></div>
+<div class="box"><h3>My ID card</h3><p>Add your photo and print.</p><a class="btn" href="#idcard">Open ID card</a></div></div>
+<div class="row"><button class="btn alt" id="out">Log out</button></div>`;
+$("#out").onclick=()=>{me=null;render();location.hash="login"};
+$("#card").innerHTML=`<div class="id"><div class="top">Royal College of Health<small>Shendam, Plateau State</small></div>
+<div class="body"><div class="photo" id="pic">Photo</div><h3>${esc(s.name)}</h3><p>${c[0]}<br><b>${esc(me)}</b><br>Session 2026/2027</p><p style="margin-top:20px">____________<br><small>Registrar</small></p></div></div>
+<div class="noprint"><label for="file">Passport photo</label><input type="file" id="file" accept="image/*" style="max-width:320px"><div class="row"><button class="btn" onclick="print()">Print ID card</button></div></div>`;
+$("#file").onchange=e=>{
+const f=e.target.files[0];if(!f)return;const r=new FileReader();
+r.onload=()=>{const img=document.createElement("img");img.id="pic";img.className="photo";img.alt="Student photo";img.src=r.result;$("#pic").replaceWith(img)};
+r.readAsDataURL(f);
+};
+showResults();
+const ok=s.admitted||me==="RCH/DEMO/001",wait="<p class=\"msg\">Your admission is awaiting confirmation by the college. Check again later.</p>";
+$("#dash").insertAdjacentHTML("afterbegin",ok?'<p class="msg">Admission confirmed. <a href="#admission">Print your admission letter</a></p>':wait);
+if(!ok){$("#card").innerHTML=$("#letter").innerHTML=wait;return}
+$("#letter").innerHTML=`<div class="box"><h3>Royal College of Health</h3><p>Shendam, Plateau State, Nigeria</p>
+<p>Date: ${esc(s.admitted||"Demo")}</p><p><b>Letter of provisional admission</b></p><p>Dear ${esc(s.name)},</p>
+<p>We are pleased to offer you provisional admission to study <b>${c[0]}</b> for the 2026/2027 session.</p>
+<p>Matriculation number: <b>${esc(me)}</b></p>
+<p>This offer depends on verification of your original credentials and payment of the required fees.</p>
+<p style="margin-top:40px">____________________<br>Registrar (signature and stamp)</p></div>
+<div class="row noprint"><button class="btn" onclick="print()">Print admission letter</button></div>`;
+}
+
+if(db.fees)db.fees.forEach((f,i)=>{courses[i][3]=f[0];courses[i][4]=f[1]});
+db.news=db.news||[];
+const posted=$("#news .grid"),fixed=posted.innerHTML;
+function showPublic(){
+posted.innerHTML=db.news.map(n=>`<div class="box">${n.img?`<figure><img src="${n.img}" alt="${esc(n.caption||n.title)}" style="width:100%;border-radius:4px"><figcaption><small>${esc(n.caption||"")}</small></figcaption></figure>`:""}<h3>${esc(n.title)}</h3><p>${esc(n.text)}</p></div>`).join("")+fixed;
+$("#feeRows").innerHTML=courses.map(c=>`<tr><td>${c[0]}</td><td>${naira(c[3])}</td><td>${naira(c[4])}</td><td>${naira(c[3]+c[4])}</td></tr>`).join("");
+}
+function showAdmin(){
+const groups={};
+(db.results||[]).forEach(r=>{const x=db.students[r.id];if(!x)return;const k=`${courses[x.course][0]}, ${r.level}, ${r.sem}`;(groups[k]=groups[k]||[]).push({...r,name:x.name})});
+$("#resultList").innerHTML=Object.keys(groups).sort().map(k=>{
+const list=groups[k],subjects=[...new Set(list.map(r=>r.subject))].sort();
+const rows=[...new Set(list.map(r=>r.id))].sort().map((id,i)=>{
+const mine=list.filter(r=>r.id===id),avg=mine.reduce((t,r)=>t+r.score,0)/mine.length;
+return `<tr><td>${i+1}</td><td>${esc(id)}</td><td>${esc(mine[0].name)}</td>${subjects.map(x=>{const r=mine.find(m=>m.subject===x);return `<td>${r?r.score+" "+grade(r.score):"-"}</td>`}).join("")}<td>${avg.toFixed(1)}</td></tr>`;
+}).join("");
+return `<details class="box" style="margin-top:8px"><summary><b>${esc(k)}</b></summary><div class="scroll"><table><tr><th>S/N</th><th>Matriculation number</th><th>Name</th>${subjects.map(x=>`<th>${esc(x)}</th>`).join("")}<th>Average</th></tr>${rows}</table></div><button class="btn noprint" data-sheet style="margin-top:12px">Print broadsheet</button></details>`;
+}).join("")||"<p>No results published yet.</p>";
+$("#resultList").querySelectorAll("[data-sheet]").forEach(btn=>btn.onclick=()=>{
+const box=btn.parentElement;box.classList.add("printme");document.body.classList.add("sheet");
+addEventListener("afterprint",()=>{box.classList.remove("printme");document.body.classList.remove("sheet")},{once:true});
+print();
+});
+$("#appRows").innerHTML=Object.entries(db.apps).map(([no,a])=>`<tr><td>${no}</td><td>${esc(a.name)}</td><td>${esc(a.phone)}</td><td>${courses[a.course][0]}</td><td>${esc(a.date)}</td><td>${esc(a.sid||"Not yet passed")}</td></tr>`).join("")||'<tr><td colspan="6">No applications yet.</td></tr>';
+$("#studentRows").innerHTML=Object.entries(db.students).map(([id,x])=>`<tr><td>${esc(id)}</td><td>${esc(x.name)}</td><td>${courses[x.course][0]}</td><td>${x.admitted?"Confirmed":id==="RCH/DEMO/001"?"Demo":`<button class="btn" data-admit="${esc(id)}">Confirm</button>`}</td><td><button class="btn alt" data-student="${esc(id)}">Remove</button></td></tr>`).join("")||'<tr><td colspan="5">No students yet.</td></tr>';
+$("#feeInputs").innerHTML=courses.map((c,i)=>`<fieldset><legend>${c[0]}</legend>${["First","Second"].map((n,j)=>`<label>${n} semester (₦)<input style="width:100%" type="number" min="0" name="f${i}_${j}" value="${c[3+j]}" required></label>`).join("")}</fieldset>`).join("");
+$("#newsAdmin").innerHTML=db.news.map((n,i)=>`<p>${esc(n.title)} <button class="btn alt" data-news="${i}">Delete</button></p>`).join("")||"<p>Nothing posted yet.</p>";
+}
+function setAdmin(on){$("#panel").hidden=!on;$("#adminLogin").hidden=on;$("#adminMsg").textContent="";if(on)showAdmin()}
+$("#adminLogin").onsubmit=e=>{
+e.preventDefault();const d=data(e.target);
+if(d.user!=="admin"||d.pass!=="admin123"){$("#adminMsg").textContent="Username or password is incorrect.";return}
+e.target.reset();$("#adminMsg").textContent="";twoFactor($("#adminLogin"),()=>setAdmin(true));
+};
+$("#adminOut").onclick=()=>setAdmin(false);
+function changed(text){save();showPublic();showAdmin();render();$("#adminMsg").textContent=text}
+$("#feeForm").onsubmit=e=>{
+e.preventDefault();const d=data(e.target);
+db.fees=courses.map((c,i)=>[c[3]=+d[`f${i}_0`],c[4]=+d[`f${i}_1`]]);changed("Fees saved.");
+};
+function shrink(file){
+return new Promise((ok,fail)=>{
+const img=new Image(),url=URL.createObjectURL(file);
+img.onload=()=>{const k=Math.min(1,800/Math.max(img.width,img.height)),c=document.createElement("canvas");c.width=img.width*k;c.height=img.height*k;c.getContext("2d").drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(url);ok(c.toDataURL("image/jpeg",.7))};
+img.onerror=fail;img.src=url;
+});
+}
+$("#newsForm").onsubmit=async e=>{
+e.preventDefault();const form=e.target,{photo,...n}=data(form);
+if(photo.size){try{n.img=await shrink(photo)}catch(x){$("#adminMsg").textContent="That photo could not be read. Choose a JPG or PNG.";return}}
+db.news.unshift(n);form.reset();changed("News published.");
+try{localStorage.setItem("rch",JSON.stringify(db))}catch(x){$("#adminMsg").textContent="News is showing, but this browser could not save it. It will be lost when you reload."}
+};
+$("#panel").onclick=e=>{
+const {student,news,admit}=e.target.dataset;
+if(admit){db.students[admit].admitted=new Date().toLocaleDateString("en-GB");changed("Admission confirmed for "+db.students[admit].name+".")}
+if(student&&confirm("Remove "+student+"?")){
+delete db.students[student];
+for(const no in db.apps)if(db.apps[no].sid===student)delete db.apps[no];
+if(me===student)me=null;changed("Student removed.");
+}
+if(news!==undefined){db.news.splice(+news,1);changed("News deleted.")}
+};
+$("#addCourse").innerHTML=$(".courses").innerHTML;
+$("#addForm").onsubmit=e=>{
+e.preventDefault();const d=data(e.target),id=newMatric(+d.course);
+db.students[id]={name:d.name,course:+d.course,pass:d.pass,admitted:new Date().toLocaleDateString("en-GB")};e.target.reset();
+changed(`${d.name} added. Matriculation number: ${id}`);$("#adminMsg").scrollIntoView({block:"center"});
+};
+showPublic();
+$("#resCourse").innerHTML=$(".courses").innerHTML;
+const grade=n=>n>=70?"A":n>=60?"B":n>=50?"C":n>=45?"D":n>=40?"E":"F";
+function showResults(){
+const groups={};
+(db.results||[]).filter(r=>r.id===me).forEach(r=>(groups[r.level+", "+r.sem]=groups[r.level+", "+r.sem]||[]).push(r));
+$("#myResults").innerHTML=Object.keys(groups).sort().map(k=>`<h3 style="margin-top:20px">${k}</h3><div class="scroll"><table><tr><th>Subject</th><th>Score</th><th>Grade</th></tr>${groups[k].map(r=>`<tr><td>${esc(r.subject)}</td><td>${r.score}</td><td>${grade(r.score)}</td></tr>`).join("")}</table></div>`).join("")+(Object.keys(groups).length?'<div class="row noprint"><button class="btn" onclick="print()">Print results</button></div>':"<p>No results have been published for you yet.</p>");
+}
+$("#resultForm").onsubmit=e=>{
+e.preventDefault();const d=data(e.target),good=[],bad=[];
+d.rows.split("\n").filter(l=>l.trim()).forEach(l=>{
+const [a="",b=""]=l.split(","),id=a.trim().toUpperCase(),score=Number(b.trim()),x=db.students[id];
+if(x&&x.course==d.course&&b.trim()&&score>=0&&score<=100)good.push({id,score,level:d.level,sem:d.sem,subject:d.subject.trim()});else bad.push(l);
+});
+if(bad.length){$("#adminMsg").textContent="Nothing was published. Correct these lines: "+bad.join("; ");$("#adminMsg").scrollIntoView({block:"center"});return}
+db.results=(db.results||[]).filter(r=>!good.some(g=>g.id===r.id&&g.level===r.level&&g.sem===r.sem&&g.subject===r.subject)).concat(good);
+e.target.reset();changed(good.length+" result(s) published.");$("#adminMsg").scrollIntoView({block:"center"});
+};
+render();
+function route(){
+let h=location.hash.slice(1)||"home";
+if(!document.querySelector("section#"+CSS.escape(h)))h="home";
+document.querySelectorAll("section").forEach(x=>x.classList.toggle("on",x.id===h));
+document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("on",a.hash==="#"+h));
+$("#nav").classList.remove("open");if(!$("#panel").hidden)showAdmin();scrollTo(0,0);
+}
+$("#menu").onclick=()=>$("#nav").classList.toggle("open");
+addEventListener("hashchange",route);
+render();route();
+</script>
+</body>
+</html>
